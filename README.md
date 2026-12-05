@@ -7,9 +7,9 @@
 **Finance & Business Analytics · SQL · Python · R · Power BI · Tableau**
 
  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg">
-  <img alt="Animated roles: financial data, SQL Python R Power BI Tableau, projects, open to roles" src="assets/typing-dark.svg" width="820">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/typing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/typing-light.svg">
+  <img alt="Animated roles: financial data, SQL Python R Power BI Tableau, projects, open to roles" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/typing-dark.svg" width="820">
 </picture>
 
 
