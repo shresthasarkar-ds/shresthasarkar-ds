@@ -189,7 +189,7 @@ Financial risk & distress modelling · Capital markets & trading · Business int
  
 | Power BI – Financial Distress Dashboard | Monte Carlo Stock Price Simulation |
 |:---:|:---:|
-| ![Financial Distress Dashboard](<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/8235083f-3ae2-47dd-9f77-bf269f1ca856" />) |![Monte Carlo Stock Price Simulation](<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/95786d17-09ea-4aca-a0a3-c59056f36ce3" />)|
+| ![Financial Distress Dashboard](<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/3e8cff52-6b44-4436-aa2b-1cea0186c71c" />) |![Monte Carlo Stock Price Simulation](<img width="712" height="393" alt="Monte_Carlo_Stock_Price_Simulation" src="https://github.com/user-attachments/assets/48552e3e-cfa3-44cb-91ea-122a61c4142e" />)|
 
  
 | EUR/USD Forex Analysis | Employee Analytics (R) |
