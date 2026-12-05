@@ -169,9 +169,9 @@ Financial risk & distress modelling · Capital markets & trading · Business int
 ## 📈 GitHub Stats & Contribution Activity
 <div align="center">
 
-<a href="https://github.com/shresthasarkar-ds"><img src="https://raw.githubusercontent.com/shresthasarkar-ds/shresthasarkar-ds/main/profile/stats.svg" alt="Shrestha's GitHub stats" height="170"></a> <a href="https://github.com/shresthasarkar-ds?tab=repositories"><img src="https://raw.githubusercontent.com/shresthasarkar-ds/shresthasarkar-ds/main/profile/top-langs.svg" alt="Most used languages" height="170"></a>
+<a href="https://github.com/shresthasarkar-ds"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/profile/stats.svg" alt="Shrestha's GitHub stats" height="170"></a> <a href="https://github.com/shresthasarkar-ds?tab=repositories"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/profile/top-langs.svg" alt="Most used languages" height="170"></a>
 
-<a href="https://github.com/shresthasarkar-ds"><img src="https://raw.githubusercontent.com/shresthasarkar-ds/shresthasarkar-ds/main/profile/streak.svg" alt="GitHub contribution streak" width="495"></a>
+<a href="https://github.com/shresthasarkar-ds"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/profile/streak.svg" alt="GitHub contribution streak" width="495"></a>
 
 </div>
 
