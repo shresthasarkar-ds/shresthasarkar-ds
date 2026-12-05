@@ -200,7 +200,12 @@ Financial risk & distress modelling · Capital markets & trading · Business int
 |[Employee Analytics in R](<img width="2400" height="1800" alt="anova_residuals_qq_plot" src="https://github.com/user-attachments/assets/229028a1-c9f9-4636-9cc1-f04b1eda7f59" /> | <img width="1440" height="760" alt="Fig19_Lockdown_Scenarios" src="https://github.com/user-attachments/assets/b2cd0160-8694-4b2b-8981-e17f8586b8f5" />|
  
 </div>
- 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shresthasarkar-ds/shresthasarkar-ds/main/assets/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shresthasarkar-ds/shresthasarkar-ds/main/assets/wave-light.svg">
+  <img alt="" src="https://raw.githubusercontent.com/shresthasarkar-ds/shresthasarkar-ds/main/assets/wave-dark.svg" width="100%">
+</picture>
 
 ## 📫 Let's Connect
 
