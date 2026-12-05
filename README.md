@@ -187,18 +187,17 @@ Financial risk & distress modelling · Capital markets & trading · Business int
 
 <div align="center">
  
-| Power BI – Financial Distress Dashboard | Monte Carlo Stock Price Simulation |
+| Power BI – Financial Distress Dashboard | SQL Data Warehouse – Data Model |
 |:---:|:---:|
-|(<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/3e8cff52-6b44-4436-aa2b-1cea0186c71c" />) |(<img width="712" height="393" alt="Monte_Carlo_Stock_Price_Simulation" src="https://github.com/user-attachments/assets/48552e3e-cfa3-44cb-91ea-122a61c4142e" />)|
-
+|<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/3e8cff52-6b44-4436-aa2b-1cea0186c71c" /> | <img width="1182" height="651" alt="High level Architecture" src="https://github.com/user-attachments/assets/3a424a45-537a-4bcb-aa13-0f7a1b8c5ea2" />|
  
-| EUR/USD Forex Analysis | Employee Analytics (R) |
+| EUR/USD Forex Analysis | Monte Carlo Stock Price Simulation  |
 |:---:|:---:|
-| ![EUR/USD Forex Analysis](<img width="683" height="517" alt="EUR_USD_close_price_trend" src="https://github.com/user-attachments/assets/9f6e3989-961d-4f6e-b707-d4e2dc2e2f78" />)|![Employee Analytics in R](<img width="2400" height="1800" alt="anova_residuals_qq_plot" src="https://github.com/user-attachments/assets/229028a1-c9f9-4636-9cc1-f04b1eda7f59" />)|
+|<img width="683" height="517" alt="EUR_USD_close_price_trend" src="https://github.com/user-attachments/assets/9f6e3989-961d-4f6e-b707-d4e2dc2e2f78" />|<img width="713" height="461" alt="Distribution_of_Final_Portfolio_Values" src="https://github.com/user-attachments/assets/853f83a9-83bb-41b2-b512-62fdb150395b" />
  
-| SQL Data Warehouse – Data Model | COVID-19 SEIQR Epidemic Model |
+|Employee Analytics (R) | COVID-19 SEIQR Epidemic Model |
 |:---:|:---:|
-| ![SQL Data Warehouse Data Model](<img width="1182" height="651" alt="High level Architecture" src="https://github.com/user-attachments/assets/3a424a45-537a-4bcb-aa13-0f7a1b8c5ea2" />)| ![COVID-19 SEIQR Model](<img width="1440" height="760" alt="Fig19_Lockdown_Scenarios" src="https://github.com/user-attachments/assets/b2cd0160-8694-4b2b-8981-e17f8586b8f5" />)|
+|[Employee Analytics in R](<img width="2400" height="1800" alt="anova_residuals_qq_plot" src="https://github.com/user-attachments/assets/229028a1-c9f9-4636-9cc1-f04b1eda7f59" /> | <img width="1440" height="760" alt="Fig19_Lockdown_Scenarios" src="https://github.com/user-attachments/assets/b2cd0160-8694-4b2b-8981-e17f8586b8f5" />|
  
 </div>
  
