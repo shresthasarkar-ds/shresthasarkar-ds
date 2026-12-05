@@ -26,9 +26,9 @@
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
-  <img alt="" src="assets/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-light.svg">
+  <img alt="" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -64,9 +64,9 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
-  <img alt="" src="assets/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-light.svg">
+  <img alt="" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -75,30 +75,30 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 
 <div align="center">
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white
+https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
+https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white
+https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white
+https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black
+https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white
+https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white
+https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white
+https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white
+https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white
+https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge
+https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white
+https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black
+https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white
+https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
+https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white
 </div>
 
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
-  <img alt="" src="assets/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-light.svg">
+  <img alt="" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -131,9 +131,9 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
-  <img alt="" src="assets/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-light.svg">
+  <img alt="" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -150,9 +150,9 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
-  <img alt="" src="assets/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-light.svg">
+  <img alt="" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -176,14 +176,14 @@ Financial risk & distress modelling · Capital markets & trading · Business int
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
-  <img alt="" src="assets/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-light.svg">
+  <img alt="" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg" width="100%">
 </picture>
  
 </div>
  
-## 🖼️ Screenshots
+## 🖼️ Graphs & Diagrams
 
 <div align="center">
  
@@ -202,9 +202,9 @@ Financial risk & distress modelling · Capital markets & trading · Business int
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shresthasarkar-ds/shresthasarkar-ds/main/assets/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shresthasarkar-ds/shresthasarkar-ds/main/assets/wave-light.svg">
-  <img alt="" src="https://raw.githubusercontent.com/shresthasarkar-ds/shresthasarkar-ds/main/assets/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-light.svg">
+  <img alt="" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg" width="100%">
 </picture>
 
 ## 📫 Let's Connect
@@ -220,9 +220,9 @@ I'm open to entry-level Business / Data / Financial Analyst roles. Find me on th
 [![GitHub](https://img.shields.io/badge/GitHub-shresthasarkar--ds-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shresthasarkar-ds)
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
-  <img alt="" src="assets/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-light.svg">
+  <img alt="" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/wave-dark.svg" width="100%">
 </picture>
  
 ⭐ Thanks for visiting my profile!
