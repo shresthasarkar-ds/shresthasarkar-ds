@@ -5,12 +5,14 @@
 # Hi, I'm Shrestha Sarkar 👋
 
 **Finance & Business Analytics · SQL · Python · R · Power BI · Tableau**
- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="C:/Users/sarka/Downloads/typing-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="C:/Users/sarka/Downloads/typing-light.svg">
-  <img alt="Animated roles: financial data, SQL Python R Power BI Tableau, projects, open to roles" src="C:/Users/sarka/Downloads/typing-dark.svg" width="820">
+
+ <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg">
+  <img alt="Animated roles: financial data, SQL Python R Power BI Tableau, projects, open to roles" src="assets/typing-dark.svg" width="820">
 </picture>
+
+
 📍 Bengaluru, India &nbsp;|&nbsp; 🎓 PGDM (Finance & Business Analytics), B.Sc. (Mathematics) &nbsp;|&nbsp; 🗣️ Bengali · English · Hindi
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shrestha--sarkar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrestha-sarkar)
@@ -24,9 +26,9 @@
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="C:/Users/sarka/Downloads/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="C:/Users/sarka/Downloads/wave-light.svg">
-  <img alt="" src="C:/Users/sarka/Downloads/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
+  <img alt="" src="assets/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -49,9 +51,9 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="C:/Users/sarka/Downloads/status-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="C:/Users/sarka/Downloads/status-light.svg">
-  <img alt="Open to entry-level Business, Data and Financial Analyst roles" src="C:/Users/sarka/Downloads/status-dark.svg" width="420">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/status-light.svg">
+  <img alt="Open to entry-level Business, Data and Financial Analyst roles" src="assets/status-dark.svg" width="420">
 </picture>
  
 </div>
@@ -62,9 +64,9 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="C:/Users/sarka/Downloads/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="C:/Users/sarka/Downloads/wave-light.svg">
-  <img alt="" src="C:/Users/sarka/Downloads/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
+  <img alt="" src="assets/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -94,9 +96,9 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="C:/Users/sarka/Downloads/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="C:/Users/sarka/Downloads/wave-light.svg">
-  <img alt="" src="C:/Users/sarka/Downloads/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
+  <img alt="" src="assets/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -129,9 +131,9 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="C:/Users/sarka/Downloads/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="C:/Users/sarka/Downloads/wave-light.svg">
-  <img alt="" src="C:/Users/sarka/Downloads/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
+  <img alt="" src="assets/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -148,9 +150,9 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="C:/Users/sarka/Downloads/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="C:/Users/sarka/Downloads/wave-light.svg">
-  <img alt="" src="C:/Users/sarka/Downloads/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
+  <img alt="" src="assets/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -174,9 +176,9 @@ Financial risk & distress modelling · Capital markets & trading · Business int
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="C:/Users/sarka/Downloads/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="C:/Users/sarka/Downloads/wave-light.svg">
-  <img alt="" src="C:/Users/sarka/Downloads/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
+  <img alt="" src="assets/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -203,9 +205,9 @@ Financial risk & distress modelling · Capital markets & trading · Business int
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="C:/Users/sarka/Downloads/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="C:/Users/sarka/Downloads/wave-light.svg">
-  <img alt="" src="C:/Users/sarka/Downloads/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
+  <img alt="" src="assets/wave-dark.svg" width="100%">
 </picture>
  
 </div>
@@ -226,9 +228,9 @@ I'm open to entry-level Business / Data / Financial Analyst roles. Find me on th
 [![GitHub](https://img.shields.io/badge/GitHub-shresthasarkar--ds-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shresthasarkar-ds)
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="C:/Users/sarka/Downloads/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="C:/Users/sarka/Downloads/wave-light.svg">
-  <img alt="" src="C:/Users/sarka/Downloads/wave-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
+  <img alt="" src="assets/wave-dark.svg" width="100%">
 </picture>
  
 ⭐ Thanks for visiting my profile!
