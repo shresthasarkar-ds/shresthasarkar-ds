@@ -4,17 +4,33 @@
 
 # Hi, I'm Shrestha Sarkar 👋
 
-**Business & Data Analyst · Finance + Analytics · SQL · Python · R · Power BI · Tableau**
-
+**Finance & Business Analytics · SQL · Python · R · Power BI · Tableau**
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="C:\Users\sarka\Downloads\typing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="C:\Users\sarka\Downloads\typing-light.svg">
+  <img alt="Animated roles: financial data, SQL Python R Power BI Tableau, projects, open to roles" src="C:\Users\sarka\Downloads\typing-dark.svg" width="820">
+</picture>
 📍 Bengaluru, India &nbsp;|&nbsp; 🎓 PGDM (Finance & Business Analytics), B.Sc. (Mathematics) &nbsp;|&nbsp; 🗣️ Bengali · English · Hindi
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shrestha--sarkar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrestha-sarkar)
 [![Email](https://img.shields.io/badge/Email-sarkarshrestha88%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:sarkarshrestha88@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-shresthasarkar--ds-181717?logo=github&logoColor=white)](https://github.com/shresthasarkar-ds)
-
+[![Tableau Public](https://img.shields.io/badge/Tableau%20Public-Dashboards-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/shrestha.sarkar/vizzes)
+[![Microsoft Learn](https://img.shields.io/badge/Microsoft%20Learn-7%20Badges-0078D4?logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/shresthasarkar-8890/)
 </div>
 
 ---
+<div align="center">
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="C:\Users\sarka\Downloads\wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="C:\Users\sarka\Downloads\wave-light.svg">
+  <img alt="" src="C:\Users\sarka\Downloads\wave-dark.svg" width="100%">
+</picture>
+ 
+</div>
+
 
 ## 👩‍💻 About Me
 
@@ -23,13 +39,35 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 - 📊 Built a financial-distress classifier with **87.6% accuracy and 0.94 AUC**
 - 🗄️ Designed a SQL Server data warehouse with ETL, data models and an analytics layer
 - 🎲 Simulated stock prices and portfolio risk with Monte Carlo methods in Python
-- 📈 Hands-on market experience as a Capital Market Analyst Intern at Tradeshala
-
+- 📈 Capital Market Analyst Intern at Tradeshala (demo and live trading, VSA research, market blogging)
+ 
 ## 📌 Current Status
 
 > 🟢 **Open to entry-level Business Analyst / Data Analyst opportunities.**
+
+ 
+<div align="center">
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="C:\Users\sarka\Downloads\status-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="C:\Users\sarka\Downloads\status-light.svg">
+  <img alt="Open to entry-level Business, Data and Financial Analyst roles" src="C:\Users\sarka\Downloads\status-dark.svg" width="420">
+</picture>
+ 
+</div>
+ 
 > 🔭 Currently focused on SQL data engineering, financial analytics and publishing more projects here.
 
+
+<div align="center">
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="C:\Users\sarka\Downloads\wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="C:\Users\sarka\Downloads\wave-light.svg">
+  <img alt="" src="C:\Users\sarka\Downloads\wave-dark.svg" width="100%">
+</picture>
+ 
+</div>
 
 ## 🛠️ Tech Stack
 
@@ -38,73 +76,169 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+</div>
 
+<div align="center">
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="C:\Users\sarka\Downloads\wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="C:\Users\sarka\Downloads\wave-light.svg">
+  <img alt="" src="C:\Users\sarka\Downloads\wave-dark.svg" width="100%">
+</picture>
+ 
 </div>
 
 ## 🚀 Featured Projects
 
+ 
+### Technical projects
+ 
 | Project | What it does | Tools |
 |---|---|---|
-| [**SQL Data Warehouse**](https://github.com/shresthasarkar-ds/Sql-data-warehouse-project) | Modern data warehouse with ETL to load, clean and transform raw data, plus data models for reporting | T-SQL, SQL Server |
-| [**SQL Exploratory Data Analysis**](https://github.com/shresthasarkar-ds/sql-exploratory-data-analysis-project) | Change-over-time, cumulative, segmentation and part-to-whole analysis using window functions and CTEs | T-SQL, SQL Server |
-| [**Python Mini Projects**](https://github.com/shresthasarkar-ds/Python-Mini-Projects) | Small hands-on projects in data analysis and visualisation | Python | 
-| [**Monte Carlo Stock & Portfolio Simulator**](https://github.com/shresthasarkar-ds/Python-STOCK-PRICE-MONTE-CARLO-SIMULATOR) | Simulates stock price paths and portfolio outcomes to show return range and downside risk | Python, NumPy, Matplotlib, Colab |
-| [**EUR/USD Forex Analysis & Prediction**](https://github.com/shresthasarkar-ds/Python-EUR-USD-FOREX-TRADING-ANALYSIS-AND-PREDICTION) | Analysis and prediction of EUR/USD price movements with notebook, dataset and report | Python, Pandas, Matplotlib, Colab |
+| [**SQL Data Warehouse**](https://github.com/shresthasarkar-ds/Sql-data-warehouse-project) | Modern data warehouse with ETL to load, clean and transform raw data, plus data models and an analytics layer for reporting | T-SQL, SQL Server |
+| [**SQL Exploratory Data Analysis**](https://github.com/shresthasarkar-ds/sql-exploratory-data-analysis-project) | Change-over-time, cumulative, segmentation and part-to-whole analysis using window functions and CTEs | T-SQL |
+| [**Python Mini Projects**](https://github.com/shresthasarkar-ds/Python-Mini-Projects) | Beginner-friendly command-line projects such as an EMI calculator, mini banking system, temperature converter, password strength checker and budget calculator | Python |
+| [**Monte Carlo Stock & Portfolio Simulator**](https://github.com/shresthasarkar-ds/Python-STOCK-PRICE-MONTE-CARLO-SIMULATOR) | Simulates stock price paths and portfolio outcomes to show return range and downside risk | Python, NumPy, Matplotlib |
+| [**EUR/USD Forex Analysis & Prediction**](https://github.com/shresthasarkar-ds/Python-EUR-USD-FOREX-TRADING-ANALYSIS-AND-PREDICTION) | Python-based analysis and prediction of EUR/USD price movements from historical forex data | Python, Pandas, Matplotlib, Colab |
+| [**Employee Analytics Using R**](https://github.com/shresthasarkar-ds/R-Employee-Analytics) | Analysis and hypothesis tests on 1,000 employee records. Salary differs significantly by job title (Welch ANOVA, p < 0.001) but not by gender or employment status | R, ggplot2 |
+ 
+### Academic projects
+ 
+| Project | Highlights | Tools |
+|---|---|---|
+| [**Financial Distress Prediction**](https://github.com/shresthasarkar-ds/Financial-Distress-Prediction-Using-Analytics-An-Empirical-Study-Using-Classification-Models/tree/academic-projects) | Logistic regression, decision tree and random forest on 14 years of ratios for 12 companies. **87.6% accuracy, 0.94 AUC**; current ratio and ROA were the strongest predictors | R, Python, Power BI, Excel |
+| [**Health Insurance Adoption Study**](https://github.com/shresthasarkar-ds/A-study-on-customer-awareness-and-adoption-on-Health-Insurance-among-Educated-Youth/tree/academic-projects) | Survey of 65 young adults. Income (p = 0.006) and employment (p = 0.003) were linked to ownership; 92% were aware, yet 40% were uninsured | SPSS, Excel |
+| [**COVID-19 SEIQR Epidemic Model**](https://github.com/shresthasarkar-ds/A-Mathematical-Study-of-COVID-19-Using-a-SEIQR-Epidemic-Model/tree/academic-projects) | 5-compartment model with R₀, stability and bifurcation analysis, lockdown scenarios, and Euler and RK4 solvers | C++, Excel, Scilab, LaTeX |
+| [**Graph Theory: Classical Problems & Applications**](https://github.com/shresthasarkar-ds/A-Mathematical-Study-of-Graph-Theory-Classical-Problems-and-Modern-Applications/tree/academic-projects) | 6-chapter report on classical problems (Königsberg bridges, shortest path, spanning tree, maximum flow) with Python code for every worked example | Python, NetworkX, Matplotlib |
+ 
+**Harvard Business Publishing simulations:** Marker Motion (16-quarter marketing simulation) and Five Forces (gourmet chocolate strategy simulation). Reports and slides are on my e-portfolio.
+ 
+<div align="center">
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="C:\Users\sarka\Downloads\wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="C:\Users\sarka\Downloads\wave-light.svg">
+  <img alt="" src="C:\Users\sarka\Downloads\wave-dark.svg" width="100%">
+</picture>
+ 
+</div>
 
-**Academic highlights**
+## 💼 Experience
 
-- **Financial Distress Prediction** – logistic regression (R), decision tree and random forest (Python) on 14 years of ratio data for 12 companies; current ratio and ROA were the strongest predictors.
-- **Health Insurance Adoption Study** – survey of 65 respondents analysed with chi-square, Spearman correlation and logistic regression; income and employment status were significantly linked to ownership.
-- **COVID-19 SEIQR Epidemic Model** – 5-compartment ODE model with R₀ derivation, stability and bifurcation analysis, validated on India's 2020-21 data.
+**Tradeshala · Capital Market Analyst Intern** (June – August 2025)
+ 
+- Demo trading on US$10,000 virtual capital with stop-loss, take-profit and trailing stops, logged in Excel.
+- Volume Spread Analysis on Nifty 50 and Bank Nifty with a Reliance Industries case study.
+- Researched oil, gold and natural gas drivers (TradingView, MCX, CME) and wrote a commodity trading blog.
+- Live client account assignment: 41 trades at 0.01 lot with position sizing and risk-reward planning.
+ 
+<div align="center">
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="C:\Users\sarka\Downloads\wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="C:\Users\sarka\Downloads\wave-light.svg">
+  <img alt="" src="C:\Users\sarka\Downloads\wave-dark.svg" width="100%">
+</picture>
+ 
+</div>
+ 
 
-
-## 🏅 Achievements & Badges
-
-- 🎓 Certifications: SQL Bootcamp, Tableau, Python (Pandas, NumPy, Matplotlib, Seaborn), R for Statistics, Bloomberg Market Concepts, Bloomberg ESG, Bloomberg Finance Fundamentals, NISM courses
-- 🏆 Microsoft certification badge in data analytics
-- 📘 Harvard Business Publishing Marketing and Capstone Business Simulations
-- 👥 Active member of the Analytics Club
+## 🏅 Achievements & Certifications
+ 
+- 🏆 **7 Microsoft Learn badges** in Power BI, Microsoft Fabric and the analytics process – [view profile](https://learn.microsoft.com/en-us/users/shresthasarkar-8890/)
+- 📘 Harvard Business Publishing: Marketing Simulation (Marker Motion) and Capstone Simulation (Five Forces)
+- 👥 Active member of the Analytics Club, with two presentations (AI in banking and finance, SaaS competitor analysis)
+- 🎓 **Analytics:** Python Bootcamp, Python Data Visualization (Matplotlib & Seaborn), Pandas & NumPy, SQL Bootcamp, Tableau, R for Statistics (Udemy)
+- 💹 **Finance:** Bloomberg Market Concepts, Bloomberg ESG, Bloomberg Finance Fundamentals, NISM Municipal Financing in India, NISM Financial Literacy
+- 🤖 **AI:** Claude 101 (Anthropic), Yuva AI for All (Nasscom FutureSkills Prime)
 
 <!-- Add your GitHub achievement badges here once you earn them, e.g. Pull Shark, Quickdraw, YOLO -->
 
+## 🎯 Areas of Interest
+ 
+Financial risk & distress modelling · Capital markets & trading · Business intelligence dashboards · Machine learning for finance · Predictive analytics & forecasting · Data warehousing & SQL analytics · Financial literacy & insurance
+ 
+<div align="center">
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="C:\Users\sarka\Downloads\wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="C:\Users\sarka\Downloads\wave-light.svg">
+  <img alt="" src="C:\Users\sarka\Downloads\wave-dark.svg" width="100%">
+</picture>
+ 
+</div>
+ 
 ## 🖼️ Screenshots
 
 <div align="center">
-
-| Power BI – Financial Distress Dashboard |
+ 
+| Power BI – Financial Distress Dashboard | Monte Carlo Stock Price Simulation |
 |:---:|:---:|
-
-<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/93e7eaea-2328-4845-9543-8b68a70902ee" />
-
-
-
-
-| Monte Carlo Simulation |
+| ![Financial Distress Dashboard](<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/8235083f-3ae2-47dd-9f77-bf269f1ca856" />
+) | ![Monte Carlo Stock Price Simulation](<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/95786d17-09ea-4aca-a0a3-c59056f36ce3" />
+) |
+ 
+| EUR/USD Forex Analysis | Employee Analytics (R) |
 |:---:|:---:|
-
-<img width="683" height="517" alt="EUR_USD_close_price_trend" src="https://github.com/user-attachments/assets/09cdfda5-0fc7-4afe-8256-b82288dde944" />
-
+| ![EUR/USD Forex Analysis](<img width="683" height="517" alt="EUR_USD_close_price_trend" src="https://github.com/user-attachments/assets/9f6e3989-961d-4f6e-b707-d4e2dc2e2f78" />
+) | ![Employee Analytics in R](<img width="2400" height="1800" alt="anova_residuals_qq_plot" src="https://github.com/user-attachments/assets/229028a1-c9f9-4636-9cc1-f04b1eda7f59" />
+) |
+ 
+| SQL Data Warehouse – Data Model | COVID-19 SEIQR Epidemic Model |
+|:---:|:---:|
+| ![SQL Data Warehouse Data Model](<img width="1182" height="651" alt="High level Architecture" src="https://github.com/user-attachments/assets/3a424a45-537a-4bcb-aa13-0f7a1b8c5ea2" />
+) | ![COVID-19 SEIQR Model](<img width="1440" height="760" alt="Fig19_Lockdown_Scenarios" src="https://github.com/user-attachments/assets/b2cd0160-8694-4b2b-8981-e17f8586b8f5" />
+) |
+ 
+</div>
+ 
+<div align="center">
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="C:\Users\sarka\Downloads\wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="C:\Users\sarka\Downloads\wave-light.svg">
+  <img alt="" src="C:\Users\sarka\Downloads\wave-dark.svg" width="100%">
+</picture>
+ 
+</div>
 
 
 </div>
 
 ## 📫 Let's Connect
 
-I'm happy to talk about analytics, finance, and entry-level opportunities. Reach me on [LinkedIn](https://www.linkedin.com/in/shrestha-sarkar) or at [sarkarshrestha88@gmail.com](mailto:sarkarshrestha88@gmail.com).
-
+I'm open to entry-level Business / Data / Financial Analyst roles. Find me on these platforms:
+ 
 <div align="center">
-
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shrestha--sarkar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrestha-sarkar)
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarkarshrestha88@gmail.com)
+[![Tableau Public](https://img.shields.io/badge/Tableau_Public-My_Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/shrestha.sarkar/vizzes)
+[![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-7_Badges-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/shresthasarkar-8890/)
+[![GitHub](https://img.shields.io/badge/GitHub-shresthasarkar--ds-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shresthasarkar-ds)
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="C:\Users\sarka\Downloads\wave-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="C:\Users\sarka\Downloads\wave-light.svg">
+  <img alt="" src="C:\Users\sarka\Downloads\wave-dark.svg" width="100%">
+</picture>
+ 
 ⭐ Thanks for visiting my profile!
-
+ 
 </div>
+ 
+Claude finished the response
 
