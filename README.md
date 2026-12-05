@@ -203,10 +203,6 @@ Financial risk & distress modelling · Capital markets & trading · Business int
 </div>
  
 
-
-
-</div>
-
 ## 📫 Let's Connect
 
 I'm open to entry-level Business / Data / Financial Analyst roles. Find me on these platforms:
