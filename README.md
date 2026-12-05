@@ -71,34 +71,11 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 
 ## 🛠️ Tech Stack
 
-<div align="center">
- 
-**Data analysis & BI**
- 
-<table>
-<tr><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/excel.png" width="72" height="72" alt="MS Excel"><br><b>MS Excel</b><br><sub>Pivot tables, XLOOKUP, dashboards</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/powerbi.png" width="72" height="72" alt="Power BI"><br><b>Power BI</b><br><sub>DAX, Power Query</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/tableau.png" width="72" height="72" alt="Tableau"><br><b>Tableau</b><br><sub>KPI dashboards, calculated fields</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/spss.png" width="72" height="72" alt="SPSS"><br><b>SPSS</b><br><sub>Survey and statistical tests</sub></td></tr>
-<tr><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/sqlserver.png" width="72" height="72" alt="SQL Server"><br><b>SQL Server</b><br><sub>SSMS, views, stored procedures</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/sql.png" width="72" height="72" alt="SQL"><br><b>SQL</b><br><sub>T-SQL, window functions, CTEs</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/tradingview.png" width="72" height="72" alt="TradingView"><br><b>TradingView</b><br><sub>Charting and EMA analysis</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/word.png" width="72" height="72" alt="MS Word"><br><b>MS Word</b><br><sub>Reports and documentation</sub></td></tr>
-<tr><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/powerpoint.png" width="72" height="72" alt="MS PowerPoint"><br><b>MS PowerPoint</b><br><sub>Presentations and decks</sub></td></tr>
-</table>
+<div align="center"> <img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/banner/tech-stack-banner.jpg" alt="Tech Stack" width="100%"> <img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/tech-stack-board.svg" alt="Animated tech stack with proficiency percentages" width="100%">
 
+<sub>Percentages show how well I know each tool and how much I work with it.</sub>
 
-**Python**
- 
-<table>
-<tr><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/python.png" width="72" height="72" alt="Python"><br><b>Python</b><br><sub>Analysis and automation</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/pandas.png" width="72" height="72" alt="Pandas"><br><b>Pandas</b><br><sub>Data cleaning and analysis</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/numpy.png" width="72" height="72" alt="NumPy"><br><b>NumPy</b><br><sub>Numerical computing</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/matplotlib.png" width="72" height="72" alt="Matplotlib"><br><b>Matplotlib</b><br><sub>Charts and visualisation</sub></td></tr>
-<tr><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/seaborn.png" width="72" height="72" alt="Seaborn"><br><b>Seaborn</b><br><sub>Statistical plots</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/jupyter.png" width="72" height="72" alt="Jupyter"><br><b>Jupyter</b><br><sub>Notebooks</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/colab.png" width="72" height="72" alt="Google Colab"><br><b>Google Colab</b><br><sub>Notebooks for analysis and modelling</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/vscode.png" width="72" height="72" alt="VS Code"><br><b>VS Code</b><br><sub>Code editor for scripts and SQL</sub></td></tr>
-</table>
-
-
-**R, mathematics & documentation**
- 
-<table>
-<tr><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/r.png" width="72" height="72" alt="R"><br><b>R</b><br><sub>Statistical modelling</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/ggplot2.png" width="72" height="72" alt="ggplot2"><br><b>ggplot2</b><br><sub>Data visualisation</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/dplyr.png" width="72" height="72" alt="dplyr"><br><b>dplyr</b><br><sub>Data manipulation</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/tidyverse.png" width="72" height="72" alt="tidyverse"><br><b>tidyverse</b><br><sub>Tidy data workflow</sub></td></tr>
-<tr><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/cpp.png" width="72" height="72" alt="C++"><br><b>C++</b><br><sub>Programming and problem solving</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/scilab.png" width="72" height="72" alt="Scilab"><br><b>Scilab</b><br><sub>Numerical computing and plots</sub></td><td align="center" width="25%"><img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/logos/latex.png" width="72" height="72" alt="LaTeX"><br><b>LaTeX</b><br><sub>Reports and mathematical typesetting</sub></td></tr>
-</table>
-
-</div>
- 
+<img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/skill-bars.svg" alt="Financial and analytics skill levels" width="100%"> </div> 
 <div align="center">
  
 <picture>
