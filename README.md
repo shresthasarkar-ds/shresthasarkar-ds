@@ -45,15 +45,13 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
  
 ## 📌 Current Status
 
-> 🟢 **Open to entry-level Business Analyst / Data Analyst opportunities.**
-
  
 <div align="center">
  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/status-light.svg">
-  <img alt="Open to entry-level Business, Data and Financial Analyst roles" src="assets/status-dark.svg" width="420">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/status-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/status-light.svg">
+  <img alt="Open to entry-level Business, Data and Financial Analyst roles" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/status-dark.svg)" width="420">
 </picture>
  
 </div>
@@ -74,25 +72,26 @@ I'm a PGDM (Finance & Business Analytics) student with a B.Sc. (Hons.) in Mathem
 ## 🛠️ Tech Stack
 
 <div align="center">
+|---|---|---|
+|<img width="447" height="447" alt="C++" src="https://github.com/user-attachments/assets/fc36c6aa-65f2-4aa3-bc68-55623ce3fc50" />|<img width="512" height="512" alt="latex" src="https://github.com/user-attachments/assets/c138a06b-a7b5-42cf-b0c7-bef4b1bb5fbb" />|<img width="523" height="347" alt="Scilab" src="https://github.com/user-attachments/assets/0830046d-f0a6-425d-b0f1-114f25c896d7" />|
 
-https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white
-https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
-https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white
-https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white
-https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black
-https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white
-https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white
-https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white
-https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white
-https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white
-https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge
-https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white
-https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black
-https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white
-https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
-https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white
-</div>
+|---|---|---|
+|<img width="678" height="452" alt="Excel" src="https://github.com/user-attachments/assets/facba6bd-aa46-49d7-8927-6e66279150a2" />|<img width="738" height="384" alt="power bi" src="https://github.com/user-attachments/assets/e2467437-4165-49ec-8db3-d121d658ac57" />|<img width="738" height="414" alt="Tableau" src="https://github.com/user-attachments/assets/b03694a2-e24d-49ae-b5b0-2e5455c481f0" />|
 
+|---|---|---|
+|<img width="447" height="447" alt="sql" src="https://github.com/user-attachments/assets/1f3d2ca7-500b-467a-9069-738f4d31b19f" />|<img width="447" height="447" alt="MSS" src="https://github.com/user-attachments/assets/cc6db7cf-d07a-4593-a820-2642c597b2f9" />|<img width="535" height="572" alt="my sql" src="https://github.com/user-attachments/assets/48c4a104-e1d2-48b7-bc74-33083ca28c35" />|
+
+|---|---|---|
+|<img width="554" height="554" alt="R studio" src="https://github.com/user-attachments/assets/ec5200ce-ba17-4921-9634-5240eb0ac8a3" />|<img width="415" height="481" alt="dplyr" src="https://github.com/user-attachments/assets/5a4a8c3a-c62f-4925-a771-e1162014a41f" />|<img width="368" height="414" alt="ggplot2" src="https://github.com/user-attachments/assets/ae98d3ad-b36b-4b67-a78e-04893d04b3b8" />|
+
+|---|---|---|
+|<img width="723" height="594" alt="tidyverse" src="https://github.com/user-attachments/assets/ae603e89-f9a9-4bae-9e63-4d60724dc2c4" />|<img width="1200" height="675" alt="seaborn" src="https://github.com/user-attachments/assets/39704afd-dace-48b4-bdd9-b3c338b13880" />|<img width="1200" height="628" alt="matplotlib" src="https://github.com/user-attachments/assets/09e1a062-b46d-4dc6-8b13-154872024f9c" />|
+
+|---|---|---|
+|<img width="447" height="447" alt="Python" src="https://github.com/user-attachments/assets/e207dddc-35bc-4bab-9ed6-6697d99fb54d" />|<img width="447" height="447" alt="numpy" src="https://github.com/user-attachments/assets/c37b18ed-8000-4ca6-b91d-31a752074c64" />|<img width="1080" height="675" alt="pandas" src="https://github.com/user-attachments/assets/d1f20a18-b47b-46c2-827a-b1bfbf20b865" />|
+
+|---|---|---|
+|<img width="738" height="399" alt="google colab" src="https://github.com/user-attachments/assets/f449a289-63f4-49e7-b5cd-5d4e70c2d6d6" />|<img width="447" height="447" alt="jupyter" src="https://github.com/user-attachments/assets/cd1c07a6-e794-49ae-927d-95a51f1f4f3f" />|<img width="518" height="333" alt="VS code" src="https://github.com/user-attachments/assets/6407e908-ce72-4194-8044-a63aa993d3c4" />|
 <div align="center">
  
 <picture>
