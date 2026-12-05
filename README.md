@@ -189,31 +189,20 @@ Financial risk & distress modelling · Capital markets & trading · Business int
  
 | Power BI – Financial Distress Dashboard | Monte Carlo Stock Price Simulation |
 |:---:|:---:|
-| ![Financial Distress Dashboard](<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/8235083f-3ae2-47dd-9f77-bf269f1ca856" />) |
-![Monte Carlo Stock Price Simulation](<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/95786d17-09ea-4aca-a0a3-c59056f36ce3" />)|
+| ![Financial Distress Dashboard](<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/8235083f-3ae2-47dd-9f77-bf269f1ca856" />) |![Monte Carlo Stock Price Simulation](<img width="1311" height="732" alt="Financial Distress Dashboard" src="https://github.com/user-attachments/assets/95786d17-09ea-4aca-a0a3-c59056f36ce3" />)|
 
  
 | EUR/USD Forex Analysis | Employee Analytics (R) |
 |:---:|:---:|
-| ![EUR/USD Forex Analysis](<img width="683" height="517" alt="EUR_USD_close_price_trend" src="https://github.com/user-attachments/assets/9f6e3989-961d-4f6e-b707-d4e2dc2e2f78" />)|
-![Employee Analytics in R](<img width="2400" height="1800" alt="anova_residuals_qq_plot" src="https://github.com/user-attachments/assets/229028a1-c9f9-4636-9cc1-f04b1eda7f59" />)|
+| ![EUR/USD Forex Analysis](<img width="683" height="517" alt="EUR_USD_close_price_trend" src="https://github.com/user-attachments/assets/9f6e3989-961d-4f6e-b707-d4e2dc2e2f78" />)|![Employee Analytics in R](<img width="2400" height="1800" alt="anova_residuals_qq_plot" src="https://github.com/user-attachments/assets/229028a1-c9f9-4636-9cc1-f04b1eda7f59" />)|
  
 | SQL Data Warehouse – Data Model | COVID-19 SEIQR Epidemic Model |
 |:---:|:---:|
-| ![SQL Data Warehouse Data Model](<img width="1182" height="651" alt="High level Architecture" src="https://github.com/user-attachments/assets/3a424a45-537a-4bcb-aa13-0f7a1b8c5ea2" />)| 
-![COVID-19 SEIQR Model](<img width="1440" height="760" alt="Fig19_Lockdown_Scenarios" src="https://github.com/user-attachments/assets/b2cd0160-8694-4b2b-8981-e17f8586b8f5" />)|
+| ![SQL Data Warehouse Data Model](<img width="1182" height="651" alt="High level Architecture" src="https://github.com/user-attachments/assets/3a424a45-537a-4bcb-aa13-0f7a1b8c5ea2" />)| ![COVID-19 SEIQR Model](<img width="1440" height="760" alt="Fig19_Lockdown_Scenarios" src="https://github.com/user-attachments/assets/b2cd0160-8694-4b2b-8981-e17f8586b8f5" />)|
  
 </div>
  
-<div align="center">
- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg">
-  <img alt="" src="assets/wave-dark.svg" width="100%">
-</picture>
- 
-</div>
+
 
 
 </div>
