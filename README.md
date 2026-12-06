@@ -13,7 +13,13 @@
 </picture>
 
 
-📍 Bengaluru, India &nbsp;|&nbsp; 🎓 PGDM (Finance & Business Analytics), B.Sc. (Mathematics) &nbsp;|&nbsp; 🗣️ Bengali · English · Hindi
+<div align="center"> <img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/Gif%20file/bangalore-globe.gif" alt="Map pins on a globe" height="240"> <img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/Gif%20file/bangalore-pin.gif" alt="Location pin" height="240">
+
+<b>Bengaluru, Karnataka, India</b>
+
+</div>
+
+🎓 PGDM (Finance & Business Analytics), B.Sc. (Mathematics) &nbsp;|&nbsp; 🗣️ Bengali · English · Hindi
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shrestha--sarkar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrestha-sarkar)
 [![Email](https://img.shields.io/badge/Email-sarkarshrestha88%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:sarkarshrestha88@gmail.com)
