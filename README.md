@@ -12,12 +12,15 @@
   <img alt="Animated roles: financial data, SQL Python R Power BI Tableau, projects, open to roles" src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/images/typing-dark.svg" width="820">
 </picture>
 
-
-<div align="center"> <img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/Gif%20file/bangalore-globe.gif" alt="Map pins on a globe" height="240"> <img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/Gif%20file/bangalore-pin.gif" alt="Location pin" height="240">
-
-<b>Bengaluru, Karnataka, India</b>
-
+## 📍 Based in Bengaluru, India
+ 
+<div align="center">
+ 
+<img src="https://github.com/shresthasarkar-ds/shresthasarkar-ds/blob/main/Gif%20file/bangalore-globe-zoom.gif" alt="Animated globe rotating to India and zooming into Bengaluru, Karnataka, India" width="600">
+ 
 </div>
+ 
+ 
 
 🎓 PGDM (Finance & Business Analytics), B.Sc. (Mathematics) &nbsp;|&nbsp; 🗣️ Bengali · English · Hindi
 
